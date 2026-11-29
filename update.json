@@ -1,162 +1,173 @@
 {
- "schema": 1,
- "latest": {
-  "version": "1.2.13",
-  "code": 14,
-  "build": "1165f56",
-  "released_at": "2026-11-29T12:23:00Z",
-  "size": 15119697,
-  "sha256": "5eac3f1b3c6b69d533bc8b97f0b97ccd31152030dcaa24cb93d6e20beb1161c9",
-  "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.13/kedaiin-update-1.2.13.zip",
-  "notes": "Struk & tiket diawali ESC @, kirim ulang tiket yang sudah tercetak dijawab already_printed, saklar kunci layar otomatis bisa dimatikan dari Pengaturan - Keamanan",
-  "min_from_version": "1.2.12"
- },
- "apk": {
-  "version": "1.2.13",
-  "code": 14,
-  "size": 17556234,
-  "sha256": "c96734ee8dc45fc4f928ee61410a61e07fb7ef81e992da8f6a62e7d9dfbd5eed",
-  "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.13/Kedaiin-1.2.13.apk"
- },
- "desktop": {
-  "version": "1.2.13",
-  "size": 4916224,
-  "sha256": "0d7e5a55b3e631c18d00b9259cb6c326023765f9cfed6664539b83ef64b4cc52",
-  "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.13/Kedaiin-Desktop-1.2.13.exe"
- },
- "history": [
-  {
-   "version": "1.2.12",
-   "code": 13,
-   "build": "5ee7604",
-   "released_at": "2026-11-29T11:14:04Z",
-   "size": 15118091,
-   "sha256": "2ab7e66a61678cbad823af55e6ea1db057619eb112e5c12a33fca94b4416b2a8",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.12/kedaiin-update-1.2.12.zip",
-   "notes": "Tugas pemasangan KedaiinUpgrade didaftarkan dengan setelan baterai dan bukti benar-benar dijalankan, judul layar pasang untuk UPGRADE_TASK_NOT_RUNNING, min_from_version akhirnya tertulis di paket - tanpa fitur baru",
-   "min_from_version": "1.2.10"
+  "schema": 1,
+  "latest": {
+    "version": "1.2.14",
+    "code": 15,
+    "build": "7d81a8e",
+    "released_at": "2026-11-29T13:35:28Z",
+    "size": 15122643,
+    "sha256": "18545103b740bb1871f2dd3cd0e51c71e893902b38e8d1da10b160b0ee1059a6",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.14/kedaiin-update-1.2.14.zip",
+    "notes": "mDNS gagal tidak lagi mematikan server (KD_MDNS=0 untuk mematikan advertising), task KedaiinPOS/Watchdog jalan saat laptop di baterai, rollback menolak instalasi CAMPURAN + log server di pesan gagal",
+    "min_from_version": "1.2.13"
   },
-  {
-   "version": "1.2.11",
-   "code": 12,
-   "build": "a202c96",
-   "released_at": "2026-11-29T10:25:03Z",
-   "size": 15115292,
-   "sha256": "1bd920fba2cd692c93c6bb27ac8c3d562ca54dc42fe901587bbc584c73ecec76",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.11/kedaiin-update-1.2.11.zip",
-   "notes": "Pembaruan yang melompat terlalu jauh tidak lagi menawarkan tombol Pasang: kalau versi terpasang lebih lama daripada syarat paket, layar Pembaruan menjelaskan pembaruan harus lewat installer (INSTALLER_REQUIRED) - tanpa fitur baru",
-   "min_from_version": "1.2.10"
+  "apk": {
+    "version": "1.2.14",
+    "code": 15,
+    "size": 17556234,
+    "sha256": "a2e25b70e5b3eb285697e66871cbe8fbe0748f4d5923e40b77a2790a92ec339f",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.14/Kedaiin-1.2.14.apk"
   },
-  {
-   "version": "1.2.10",
-   "code": 11,
-   "build": "25c66db",
-   "released_at": "2026-11-28T09:43:05Z",
-   "size": 15090580,
-   "sha256": "e1dcc512c369f9ec9390c3f12a46286cc771688cafc2717acf4278b58c0dc123",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.10/kedaiin-update-1.2.10.zip",
-   "notes": "Tombol Pasang benar-benar menjalankan pemasangan lewat tugas sistem KedaiinUpgrade (log lengkap, gagal dilaporkan 45 dtk), layar Pembaruan tidak terkunci di Selesai (status basi dibuang), dialog pembaruan sejajar judul - tanpa fitur baru",
-   "min_from_version": "1.2.9"
+  "desktop": {
+    "version": "1.2.14",
+    "size": 4916224,
+    "sha256": "9c047795cc9eb20f9ff65b8e2920ac68fbd0903bb8c41dddd2e1fe428ca4e6c3",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.14/Kedaiin-Desktop-1.2.14.exe"
   },
-  {
-   "version": "1.2.9",
-   "build": "4ddc306",
-   "released_at": "2026-11-28T08:27:28Z",
-   "size": 15085419,
-   "sha256": "f71002bce4d34ab50de735b73f46f4bc5b3916ad48a213ebe1ec3af76021d7f1",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.9/kedaiin-update-1.2.9.zip",
-   "notes": "3 cacat jalur pembaruan: paket kini membawa deploy/windows/*.ps1 (skrip pemasang naik versi bersama aplikasi), watchdog dijeda lewat autostart-pause.flag saat memasang, installer menulis catatan pemasangan & menolak parameter asing dengan pesan jelas - tanpa fitur baru",
-   "min_from_version": "1.2.8"
-  },
-  {
-   "version": "1.2.8",
-   "build": "ecb34d2",
-   "released_at": "2026-11-28T06:59:33Z",
-   "size": 15057853,
-   "sha256": "5622431788f4f7ff628ec206d33690c11f36e828f4fe2ffdeb9bc7c6a599e4e3",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.8/kedaiin-update-1.2.8.zip",
-   "notes": "6 perbaikan jalur pemasangan dari kejadian nyata saat memasang 1.2.7 (tombol Pasang tidak lagi diam, aplikasi hidup lagi lewat tugas Windows KedaiinPOS, cek health ikut port .env, paket versi sama ditolak, layar pemasangan tidak menggantung, Cargo.lock ikut versi) - tanpa fitur baru",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.7",
-   "build": "8ee1441",
-   "released_at": "2026-11-28T00:40:20Z",
-   "size": 15048347,
-   "sha256": "fb033e1df647a14b4c8b524371cf2d4206118bb0b7adbe7236c2bae30ce29102",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.7/kedaiin-update-1.2.7.zip",
-   "notes": "7 perbaikan QA 1.2.6 (diskon split proporsional, hierarki owner, pelayan tanpa angka uang, tunai tanpa shift, bayar kurang butuh izin, jalur darurat DB hanya loopback, daftar order pakai angka tersimpan) + pulihkan dari backup, ekspor Excel, cetak laporan shift, penanda versi baru, wizard /mulai",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.6",
-   "build": "d67234b",
-   "released_at": "2026-11-27T15:52:20Z",
-   "size": 15024451,
-   "sha256": "7b7619ee6cbd3093e213d06afb4e3814275b33fa831aa71004bc3e799594b545",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.6/kedaiin-update-1.2.6.zip",
-   "notes": "Pengaturan dipecah per kategori (10 kategori: Umum, Penjualan, Menu & Meja, Printer, Jaringan, Keamanan, Data & Backup, Pembaruan, Lisensi & Aplikasi, Audit) + sidebar & kotak cari; tautan lama #s-... tetap hidup",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.5",
-   "build": "e518e74",
-   "released_at": "2026-11-27T12:51:40Z",
-   "size": 15006636,
-   "sha256": "8a9a986c6740030b5972dc15a6de4831e276b1ba5d48d7021a57da9ca655924b",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.5/kedaiin-update-1.2.5.zip",
-   "notes": "Pembaruan satu klik: unduh dari feed + sha256 + progres + batal; cari printer (mDNS/9100/antrean Windows/COM) & transport serial; cari server + mDNS + QR; kunci layar; backup sekarang + unduh; cetak laporan A4; autostart tahan baterai + watchdog",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.4",
-   "build": "de4b184",
-   "released_at": "2026-11-26T12:04:49Z",
-   "size": 13894558,
-   "sha256": "8a7d9e63bc528e0ea05624d64425ed883807a474a23ec06ec8947515f46c33f7",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.4/kedaiin-update-1.2.4.zip",
-   "notes": "Cetak tiket dari perangkat stasiun: agen cetak per perangkat, Bluetooth dapur/bar bisa dipilih di layar, dan APK tablet bisa mencetak BLE tanpa Chrome",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.3",
-   "build": "ab81cf5",
-   "released_at": "2026-11-26T08:16:52Z",
-   "size": 13849080,
-   "sha256": "d92143d08bb1a4627b4e0dd0371e8cac64e9f805626182a83aaf33aa75571dde",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.3/kedaiin-update-1.2.3.zip",
-   "notes": "Pembaruan bisa dipasang dari layar Pengaturan, dengan rollback otomatis ke versi lama kalau versi baru tidak sehat",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.2",
-   "build": "fd0c5dc",
-   "released_at": "2026-11-26T05:32:09Z",
-   "size": 13843666,
-   "sha256": "c8c2f5256191db685aca809ddfe7f84dd26f6571dee19daae82bed05680a4de0",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.2/kedaiin-update-1.2.2.zip",
-   "notes": "Kartu Tidak terjual pindah ke tab Ringkasan, keterangan saat CSV kosong, batas angka di 7 endpoint, dan tab Laporan bisa dipindah dengan keyboard",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.1",
-   "build": "3d6ebf1",
-   "released_at": "2026-11-20T14:39:00Z",
-   "size": 13847165,
-   "sha256": "2acfc02874d59884a84f98caacbd4a7dc3c1e0e842fbeaec9bd1bc6b31a25f21",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.1/kedaiin-update-1.2.1.zip",
-   "notes": "Perbaikan refund & diskon void, kegagalan cetak tidak ditelan, expected_cash tunai tanpa shift, seksi Pembaruan di UI, cek versi lewat feed publik",
-   "min_from_version": "1.1.0"
-  },
-  {
-   "version": "1.2.0",
-   "build": "ca21782",
-   "released_at": "2026-11-20T00:00:00Z",
-   "size": 13837631,
-   "sha256": "cc38b5da656d6d3b8eedbd04bb2ce7e7b555726a284d45435c5b5b8c4d5d050d",
-   "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.0/kedaiin-update-1.2.0.zip",
-   "notes": "Sistem desain baru, 7 layar redesain",
-   "min_from_version": "1.1.0"
-  }
- ]
+  "history": [
+    {
+      "version": "1.2.13",
+      "code": 14,
+      "build": "1165f56",
+      "released_at": "2026-11-29T12:23:00Z",
+      "size": 15119697,
+      "sha256": "5eac3f1b3c6b69d533bc8b97f0b97ccd31152030dcaa24cb93d6e20beb1161c9",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.13/kedaiin-update-1.2.13.zip",
+      "notes": "Struk & tiket diawali ESC @, kirim ulang tiket yang sudah tercetak dijawab already_printed, saklar kunci layar otomatis bisa dimatikan dari Pengaturan - Keamanan",
+      "min_from_version": "1.2.12"
+    },
+    {
+      "version": "1.2.12",
+      "code": 13,
+      "build": "5ee7604",
+      "released_at": "2026-11-29T11:14:04Z",
+      "size": 15118091,
+      "sha256": "2ab7e66a61678cbad823af55e6ea1db057619eb112e5c12a33fca94b4416b2a8",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.12/kedaiin-update-1.2.12.zip",
+      "notes": "Tugas pemasangan KedaiinUpgrade didaftarkan dengan setelan baterai dan bukti benar-benar dijalankan, judul layar pasang untuk UPGRADE_TASK_NOT_RUNNING, min_from_version akhirnya tertulis di paket - tanpa fitur baru",
+      "min_from_version": "1.2.10"
+    },
+    {
+      "version": "1.2.11",
+      "code": 12,
+      "build": "a202c96",
+      "released_at": "2026-11-29T10:25:03Z",
+      "size": 15115292,
+      "sha256": "1bd920fba2cd692c93c6bb27ac8c3d562ca54dc42fe901587bbc584c73ecec76",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.11/kedaiin-update-1.2.11.zip",
+      "notes": "Pembaruan yang melompat terlalu jauh tidak lagi menawarkan tombol Pasang: kalau versi terpasang lebih lama daripada syarat paket, layar Pembaruan menjelaskan pembaruan harus lewat installer (INSTALLER_REQUIRED) - tanpa fitur baru",
+      "min_from_version": "1.2.10"
+    },
+    {
+      "version": "1.2.10",
+      "code": 11,
+      "build": "25c66db",
+      "released_at": "2026-11-28T09:43:05Z",
+      "size": 15090580,
+      "sha256": "e1dcc512c369f9ec9390c3f12a46286cc771688cafc2717acf4278b58c0dc123",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.10/kedaiin-update-1.2.10.zip",
+      "notes": "Tombol Pasang benar-benar menjalankan pemasangan lewat tugas sistem KedaiinUpgrade (log lengkap, gagal dilaporkan 45 dtk), layar Pembaruan tidak terkunci di Selesai (status basi dibuang), dialog pembaruan sejajar judul - tanpa fitur baru",
+      "min_from_version": "1.2.9"
+    },
+    {
+      "version": "1.2.9",
+      "build": "4ddc306",
+      "released_at": "2026-11-28T08:27:28Z",
+      "size": 15085419,
+      "sha256": "f71002bce4d34ab50de735b73f46f4bc5b3916ad48a213ebe1ec3af76021d7f1",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.9/kedaiin-update-1.2.9.zip",
+      "notes": "3 cacat jalur pembaruan: paket kini membawa deploy/windows/*.ps1 (skrip pemasang naik versi bersama aplikasi), watchdog dijeda lewat autostart-pause.flag saat memasang, installer menulis catatan pemasangan & menolak parameter asing dengan pesan jelas - tanpa fitur baru",
+      "min_from_version": "1.2.8"
+    },
+    {
+      "version": "1.2.8",
+      "build": "ecb34d2",
+      "released_at": "2026-11-28T06:59:33Z",
+      "size": 15057853,
+      "sha256": "5622431788f4f7ff628ec206d33690c11f36e828f4fe2ffdeb9bc7c6a599e4e3",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.8/kedaiin-update-1.2.8.zip",
+      "notes": "6 perbaikan jalur pemasangan dari kejadian nyata saat memasang 1.2.7 (tombol Pasang tidak lagi diam, aplikasi hidup lagi lewat tugas Windows KedaiinPOS, cek health ikut port .env, paket versi sama ditolak, layar pemasangan tidak menggantung, Cargo.lock ikut versi) - tanpa fitur baru",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.7",
+      "build": "8ee1441",
+      "released_at": "2026-11-28T00:40:20Z",
+      "size": 15048347,
+      "sha256": "fb033e1df647a14b4c8b524371cf2d4206118bb0b7adbe7236c2bae30ce29102",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.7/kedaiin-update-1.2.7.zip",
+      "notes": "7 perbaikan QA 1.2.6 (diskon split proporsional, hierarki owner, pelayan tanpa angka uang, tunai tanpa shift, bayar kurang butuh izin, jalur darurat DB hanya loopback, daftar order pakai angka tersimpan) + pulihkan dari backup, ekspor Excel, cetak laporan shift, penanda versi baru, wizard /mulai",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.6",
+      "build": "d67234b",
+      "released_at": "2026-11-27T15:52:20Z",
+      "size": 15024451,
+      "sha256": "7b7619ee6cbd3093e213d06afb4e3814275b33fa831aa71004bc3e799594b545",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.6/kedaiin-update-1.2.6.zip",
+      "notes": "Pengaturan dipecah per kategori (10 kategori: Umum, Penjualan, Menu & Meja, Printer, Jaringan, Keamanan, Data & Backup, Pembaruan, Lisensi & Aplikasi, Audit) + sidebar & kotak cari; tautan lama #s-... tetap hidup",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.5",
+      "build": "e518e74",
+      "released_at": "2026-11-27T12:51:40Z",
+      "size": 15006636,
+      "sha256": "8a9a986c6740030b5972dc15a6de4831e276b1ba5d48d7021a57da9ca655924b",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.5/kedaiin-update-1.2.5.zip",
+      "notes": "Pembaruan satu klik: unduh dari feed + sha256 + progres + batal; cari printer (mDNS/9100/antrean Windows/COM) & transport serial; cari server + mDNS + QR; kunci layar; backup sekarang + unduh; cetak laporan A4; autostart tahan baterai + watchdog",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.4",
+      "build": "de4b184",
+      "released_at": "2026-11-26T12:04:49Z",
+      "size": 13894558,
+      "sha256": "8a7d9e63bc528e0ea05624d64425ed883807a474a23ec06ec8947515f46c33f7",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.4/kedaiin-update-1.2.4.zip",
+      "notes": "Cetak tiket dari perangkat stasiun: agen cetak per perangkat, Bluetooth dapur/bar bisa dipilih di layar, dan APK tablet bisa mencetak BLE tanpa Chrome",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.3",
+      "build": "ab81cf5",
+      "released_at": "2026-11-26T08:16:52Z",
+      "size": 13849080,
+      "sha256": "d92143d08bb1a4627b4e0dd0371e8cac64e9f805626182a83aaf33aa75571dde",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.3/kedaiin-update-1.2.3.zip",
+      "notes": "Pembaruan bisa dipasang dari layar Pengaturan, dengan rollback otomatis ke versi lama kalau versi baru tidak sehat",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.2",
+      "build": "fd0c5dc",
+      "released_at": "2026-11-26T05:32:09Z",
+      "size": 13843666,
+      "sha256": "c8c2f5256191db685aca809ddfe7f84dd26f6571dee19daae82bed05680a4de0",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.2/kedaiin-update-1.2.2.zip",
+      "notes": "Kartu Tidak terjual pindah ke tab Ringkasan, keterangan saat CSV kosong, batas angka di 7 endpoint, dan tab Laporan bisa dipindah dengan keyboard",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.1",
+      "build": "3d6ebf1",
+      "released_at": "2026-11-20T14:39:00Z",
+      "size": 13847165,
+      "sha256": "2acfc02874d59884a84f98caacbd4a7dc3c1e0e842fbeaec9bd1bc6b31a25f21",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.1/kedaiin-update-1.2.1.zip",
+      "notes": "Perbaikan refund & diskon void, kegagalan cetak tidak ditelan, expected_cash tunai tanpa shift, seksi Pembaruan di UI, cek versi lewat feed publik",
+      "min_from_version": "1.1.0"
+    },
+    {
+      "version": "1.2.0",
+      "build": "ca21782",
+      "released_at": "2026-11-20T00:00:00Z",
+      "size": 13837631,
+      "sha256": "cc38b5da656d6d3b8eedbd04bb2ce7e7b555726a284d45435c5b5b8c4d5d050d",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.0/kedaiin-update-1.2.0.zip",
+      "notes": "Sistem desain baru, 7 layar redesain",
+      "min_from_version": "1.1.0"
+    }
+  ]
 }
