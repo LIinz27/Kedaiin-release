@@ -1,30 +1,41 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.2.15",
-    "code": 16,
-    "build": "26b7f1a",
-    "released_at": "2026-11-29T14:54:29Z",
-    "size": 15125114,
-    "sha256": "fffd86a6869a1f1588da197a5aac833c6a387af4c34d69a5fdba0aab64751a0e",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/kedaiin-update-1.2.15.zip",
-    "notes": "Layar pembaruan tidak lagi menyebut macet padahal masih bekerja: bukti aktivitas dari server, ambang 90 dtk, versi diperiksa dulu sebelum gagal dinyatakan, tombol Pasang baru merah saat kata PASANG benar, rollback tidak menghapus skrip tooling",
-    "min_from_version": "1.2.14"
+    "version": "1.2.16",
+    "code": 17,
+    "build": "824de83",
+    "released_at": "2026-11-30T12:24:06Z",
+    "size": 15152688,
+    "sha256": "cd6e1665dc5e35cbaa8ee8f3ab507124e18587b9faa8719ae0e8527e445911da",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/kedaiin-update-1.2.16.zip",
+    "notes": "Pengaman uang: merge/diskon/void tidak bisa membuat tagihan di bawah DP (PAYMENT_EXISTS + refund kelebihan tercatat & bisa dicetak), omzet = rincian metode dan CSV sama dengan layar, tunai tanpa shift masuk satu laci + baris laporan harian, struk memuat Diskon/Diterima/Kembali, cetak per 20 pekerjaan, katalog & antrean tetap jalan saat internet mati",
+    "min_from_version": "1.2.15"
   },
   "apk": {
-    "version": "1.2.15",
-    "code": 16,
-    "size": 17556822,
-    "sha256": "ce008997c481452047ca04940031633909876d424d4e32782b0a16a427d1f2d9",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-1.2.15.apk"
+    "version": "1.2.16",
+    "code": 17,
+    "size": 17561738,
+    "sha256": "a6da62edfce5e12243103dd24c9b4829e18a69b76783e589941fcd73a7157bd2",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-1.2.16.apk"
   },
   "desktop": {
-    "version": "1.2.15",
+    "version": "1.2.16",
     "size": 4916224,
-    "sha256": "e332ebf7fa34de70fccd7ee5b02646e954f75127297ea579796e29a41f190307",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/Kedaiin-Desktop-1.2.15.exe"
+    "sha256": "6e6b8d59cbcfcdc4cdc6ed6407569e59191b30f50f5c94e9ba720bf6f9b1ce50",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-Desktop-1.2.16.exe"
   },
   "history": [
+    {
+      "version": "1.2.15",
+      "code": 16,
+      "build": "26b7f1a",
+      "released_at": "2026-11-29T14:54:29Z",
+      "size": 15125114,
+      "sha256": "fffd86a6869a1f1588da197a5aac833c6a387af4c34d69a5fdba0aab64751a0e",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.15/kedaiin-update-1.2.15.zip",
+      "notes": "Layar pembaruan tidak lagi menyebut macet padahal masih bekerja: bukti aktivitas dari server, ambang 90 dtk, versi diperiksa dulu sebelum gagal dinyatakan, tombol Pasang baru merah saat kata PASANG benar, rollback tidak menghapus skrip tooling",
+      "min_from_version": "1.2.14"
+    },
     {
       "version": "1.2.14",
       "code": 15,
