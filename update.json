@@ -1,30 +1,41 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.2.16",
-    "code": 17,
-    "build": "824de83",
-    "released_at": "2026-11-30T12:24:06Z",
-    "size": 15152688,
-    "sha256": "cd6e1665dc5e35cbaa8ee8f3ab507124e18587b9faa8719ae0e8527e445911da",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/kedaiin-update-1.2.16.zip",
-    "notes": "Pengaman uang: merge/diskon/void tidak bisa membuat tagihan di bawah DP (PAYMENT_EXISTS + refund kelebihan tercatat & bisa dicetak), omzet = rincian metode dan CSV sama dengan layar, tunai tanpa shift masuk satu laci + baris laporan harian, struk memuat Diskon/Diterima/Kembali, cetak per 20 pekerjaan, katalog & antrean tetap jalan saat internet mati",
-    "min_from_version": "1.2.15"
+    "version": "1.2.17",
+    "code": 18,
+    "build": "ab930d6",
+    "released_at": "2026-12-01T00:04:25Z",
+    "size": 15168611,
+    "sha256": "9d472f45c9ceb7d6d46e780bd72ee6ca8194c0765c4d870c14715cd50a80b485",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/kedaiin-update-1.2.17.zip",
+    "notes": "Tiket dapur keluar saat Kirim ke dapur (bukan tiap ubah item) dan item batal tidak mencetak tiket kosong, status printer merah saat tes gagal, cari printer jadi jendela + hanya kandidat yang benar diuji, Bluetooth sekali pilih, hasil cetakan bisa diatur (jarak, tinggi huruf, lebar 58/80, salinan, footer, Cetak contoh)",
+    "min_from_version": "1.2.16"
   },
   "apk": {
-    "version": "1.2.16",
-    "code": 17,
-    "size": 17561738,
-    "sha256": "a6da62edfce5e12243103dd24c9b4829e18a69b76783e589941fcd73a7157bd2",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-1.2.16.apk"
+    "version": "1.2.17",
+    "code": 18,
+    "size": 17566626,
+    "sha256": "aef5b53428036e81f47711a5bbbccf27df0eb7abc22fb9ea7257e3e27d26e767",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-1.2.17.apk"
   },
   "desktop": {
-    "version": "1.2.16",
+    "version": "1.2.17",
     "size": 4916224,
-    "sha256": "6e6b8d59cbcfcdc4cdc6ed6407569e59191b30f50f5c94e9ba720bf6f9b1ce50",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/Kedaiin-Desktop-1.2.16.exe"
+    "sha256": "d5a0e27124cf9b784194aad7b2c0700df8d4ab82c26a3a7b28a9dbace664c59b",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-Desktop-1.2.17.exe"
   },
   "history": [
+    {
+      "version": "1.2.16",
+      "code": 17,
+      "build": "824de83",
+      "released_at": "2026-11-30T12:24:06Z",
+      "size": 15152688,
+      "sha256": "cd6e1665dc5e35cbaa8ee8f3ab507124e18587b9faa8719ae0e8527e445911da",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.16/kedaiin-update-1.2.16.zip",
+      "notes": "Pengaman uang: merge/diskon/void tidak bisa membuat tagihan di bawah DP (PAYMENT_EXISTS + refund kelebihan tercatat & bisa dicetak), omzet = rincian metode dan CSV sama dengan layar, tunai tanpa shift masuk satu laci + baris laporan harian, struk memuat Diskon/Diterima/Kembali, cetak per 20 pekerjaan, katalog & antrean tetap jalan saat internet mati",
+      "min_from_version": "1.2.15"
+    },
     {
       "version": "1.2.15",
       "code": 16,
