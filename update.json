@@ -1,30 +1,41 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.2.17",
-    "code": 18,
-    "build": "ab930d6",
-    "released_at": "2026-12-01T00:04:25Z",
-    "size": 15168611,
-    "sha256": "9d472f45c9ceb7d6d46e780bd72ee6ca8194c0765c4d870c14715cd50a80b485",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/kedaiin-update-1.2.17.zip",
-    "notes": "Tiket dapur keluar saat Kirim ke dapur (bukan tiap ubah item) dan item batal tidak mencetak tiket kosong, status printer merah saat tes gagal, cari printer jadi jendela + hanya kandidat yang benar diuji, Bluetooth sekali pilih, hasil cetakan bisa diatur (jarak, tinggi huruf, lebar 58/80, salinan, footer, Cetak contoh)",
-    "min_from_version": "1.2.16"
+    "version": "1.2.18",
+    "code": 19,
+    "build": "b46a9d1",
+    "released_at": "2026-12-03T03:29:51Z",
+    "size": 15175009,
+    "sha256": "7f8dee82cd428abdf3720bc1cd0b339fede8b43afd2eb9f0971f54b5269ec870",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/kedaiin-update-1.2.18.zip",
+    "notes": "Printer yang sama tidak lagi terdaftar dua kali (dikenali dari MAC perangkat, bukan alamat IP) dan antrean cetak dikunci per perangkat jadi struk tidak saling menyalip; peringatan + tombol Satukan untuk printer kembar, daftar printer menampilkan MAC",
+    "min_from_version": "1.2.17"
   },
   "apk": {
-    "version": "1.2.17",
-    "code": 18,
-    "size": 17566626,
-    "sha256": "aef5b53428036e81f47711a5bbbccf27df0eb7abc22fb9ea7257e3e27d26e767",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-1.2.17.apk"
+    "version": "1.2.18",
+    "code": 19,
+    "size": 17567306,
+    "sha256": "ce296cac7f12fc96d5a6eaf67d386b877d20ee461a73e87b09c18ae8c109e4d5",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-1.2.18.apk"
   },
   "desktop": {
-    "version": "1.2.17",
+    "version": "1.2.18",
     "size": 4916224,
-    "sha256": "d5a0e27124cf9b784194aad7b2c0700df8d4ab82c26a3a7b28a9dbace664c59b",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/Kedaiin-Desktop-1.2.17.exe"
+    "sha256": "75f1f76fcfa87cca0861e2946ff776e8e0d40aa7fc97a8f593d6365c4a074d76",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.18/Kedaiin-Desktop-1.2.18.exe"
   },
   "history": [
+    {
+      "version": "1.2.17",
+      "code": 18,
+      "build": "ab930d6",
+      "released_at": "2026-12-01T00:04:25Z",
+      "size": 15168611,
+      "sha256": "9d472f45c9ceb7d6d46e780bd72ee6ca8194c0765c4d870c14715cd50a80b485",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.2.17/kedaiin-update-1.2.17.zip",
+      "notes": "Tiket dapur keluar saat Kirim ke dapur (bukan tiap ubah item) dan item batal tidak mencetak tiket kosong, status printer merah saat tes gagal, cari printer jadi jendela + hanya kandidat yang benar diuji, Bluetooth sekali pilih, hasil cetakan bisa diatur (jarak, tinggi huruf, lebar 58/80, salinan, footer, Cetak contoh)",
+      "min_from_version": "1.2.16"
+    },
     {
       "version": "1.2.16",
       "code": 17,
