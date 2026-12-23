@@ -1,31 +1,43 @@
 {
   "schema": 1,
   "latest": {
-    "version": "1.3.2",
-    "code": 22,
-    "build": "7e6cdf8",
-    "released_at": "2026-12-08T04:40:58Z",
-    "size": 16453799,
-    "sha256": "700e4bc57a98ee01549d9ca045b971f9dd2d371cd967e3869d6dc8efd6faf99d",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/kedaiin-update-1.3.2.zip",
-    "sig_url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/kedaiin-update-1.3.2.zip.sig",
-    "notes": "Lisensi aktivasi dengan kode dari penjual (instalasi baru), printer Bluetooth (COM) untuk printer SPP, layanan bisa dimatikan/dinyalakan dan restart tidak mematikan POS, repair saat POS hidup tidak gagal lagi, sertifikat HTTPS lebih andal, antrean cetak jujur, aturan firewall ikut diperbaiki saat upgrade, stempel build yang benar-benar berjalan",
+    "version": "1.3.5",
+    "code": 25,
+    "build": "b19015a",
+    "released_at": "2026-12-23T16:33:31Z",
+    "size": 16603162,
+    "sha256": "4a3a63f157a9e8864afea942a9116aae9885628a5590411aaa68932ad7060547",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/kedaiin-update-1.3.5.zip",
+    "sig_url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/kedaiin-update-1.3.5.zip.sig",
+    "notes": "Perbaikan pemasang di Windows: PowerShell 64-bit dipilih otomatis, menunggu layanan siap dengan catatan kemajuan, log per percobaan, fase penghenti dilewati saat belum ada instalasi",
     "min_from_version": "1.2.18"
   },
   "apk": {
-    "version": "1.3.2",
-    "code": 22,
-    "size": 17571782,
-    "sha256": "9005657fece869b39314ed55c52745799049cb835b7167c2043435ea444a766d",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-1.3.2.apk"
+    "version": "1.3.5",
+    "code": 25,
+    "size": 17571786,
+    "sha256": "d082057843c3684518711aaecb0337a04435d91231465f631a0ae0808df3a2e6",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/Kedaiin-1.3.5.apk"
   },
   "desktop": {
-    "version": "1.3.2",
+    "version": "1.3.5",
     "size": 6282752,
-    "sha256": "9944719c567bfb7a6289b05cf59101721c1dc883018210cb3d6908046945f9ce",
-    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/Kedaiin-Desktop-1.3.2.exe"
+    "sha256": "f8ea4d7a4dd3ae5bdd24cf3abb5e23ee27d052212bba80e9a807d5177b03cf9d",
+    "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.5/Kedaiin-Desktop-1.3.5.exe"
   },
   "history": [
+    {
+      "version": "1.3.2",
+      "code": 22,
+      "build": "7e6cdf8",
+      "released_at": "2026-12-08T04:40:58Z",
+      "size": 16453799,
+      "sha256": "700e4bc57a98ee01549d9ca045b971f9dd2d371cd967e3869d6dc8efd6faf99d",
+      "url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/kedaiin-update-1.3.2.zip",
+      "sig_url": "https://github.com/LIinz27/Kedaiin-release/releases/download/v1.3.2/kedaiin-update-1.3.2.zip.sig",
+      "notes": "Lisensi aktivasi dengan kode dari penjual (instalasi baru), printer Bluetooth (COM) untuk printer SPP, layanan bisa dimatikan/dinyalakan dan restart tidak mematikan POS, repair saat POS hidup tidak gagal lagi, sertifikat HTTPS lebih andal, antrean cetak jujur, aturan firewall ikut diperbaiki saat upgrade, stempel build yang benar-benar berjalan",
+      "min_from_version": "1.2.18"
+    },
     {
       "version": "1.2.18",
       "code": 19,
